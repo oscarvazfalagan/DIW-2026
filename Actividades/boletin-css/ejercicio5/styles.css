@@ -1,0 +1,29 @@
+button {
+  padding: 10px 20px;
+  border: none;
+  margin: 10px;
+  border-radius: 5px;
+}
+
+.btn-normal {
+  background-color: #3498db;
+  color: white;
+  cursor: crosshair;
+}
+
+.btn-outline {
+  border: solid 2px #3498db;
+  background-color: transparent;
+  color: #3498db;
+  cursor: pointer;
+}
+
+.btn-alert {
+  background-color: #e74c3c;
+  color: white;
+  cursor: help;
+}
+
+button:hover {
+  scale: 1.1;
+}

@@ -1,0 +1,47 @@
+.caja {
+  width: 15rem;
+  height: 7rem;
+  padding: 0.5rem;
+  border: 2px solid #1565c0;
+  background-color: #e3ecfb;
+}
+
+.caja-scroll {
+  overflow: scroll;
+}
+
+.visible {
+  overflow: visible;
+}
+
+.hidden {
+  overflow: hidden;
+}
+
+.scroll {
+  overflow: scroll;
+}
+
+.auto {
+  overflow: auto;
+}
+
+.corto .scroll {
+  overflow: scroll;
+}
+
+.corto .auto {
+  overflow: auto;
+}
+
+.ejes {
+  white-space: nowrap;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+.truncado {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
