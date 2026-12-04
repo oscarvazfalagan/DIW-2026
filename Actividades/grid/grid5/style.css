@@ -1,0 +1,42 @@
+body {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  background-color: #f0f0f0;
+  font-family: sans-serif;
+}
+
+.header-nav {
+  background-color: #007bff;
+
+  align-items: center;
+  padding: 20px;
+}
+
+.main {
+  background-color: #28a745;
+}
+
+.aside {
+  background-color: #6c757d;
+}
+
+.footer {
+  background-color: #dc3545;
+}
+
+ul {
+  display: flex;
+  flex-direction: row;
+  gap: 50px;
+  list-style: none;
+}
+
+.logo {
+  color: white;
+  font-weight: bold;
+  font-size: larger;
+}
+li > a {
+  text-decoration: none;
+  color: white;
+}

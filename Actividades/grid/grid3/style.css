@@ -1,0 +1,35 @@
+.container {
+  display: grid;
+  grid-template-areas:
+    ". header header"
+    "celda2 celda3 celda3"
+    "celda4 celda4 celda4";
+  column-gap: 1px;
+  row-gap: 1px;
+}
+
+.container div {
+  background-color: slategray;
+  padding: 20px;
+  text-align: center;
+  color: white;
+}
+
+.container .area1 {
+  grid-area: header;
+  background-color: darkgoldenrod;
+}
+
+.container .area2 {
+  grid-area: celda2;
+}
+
+.container .area3 {
+  grid-area: celda3;
+  text-align: unset;
+}
+
+.container .area4 {
+  grid-area: celda4;
+  background-color: gray;
+}

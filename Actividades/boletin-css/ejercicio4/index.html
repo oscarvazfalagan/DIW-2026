@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <title>Propiedad overflow</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <h1>La propiedad overflow</h1>
+        <h2>1. Scroll vertical</h2>
+        <div class="caja caja-scroll">
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Placeat necessitatibus cupiditate ut ab eum id, veritatis sunt sit facilis corporis! Possimus, provident nostrum perspiciatis labore error sed a ad ipsam.</p>
+        </div>
+     
+        <h2>2. Los cuatro valores</h2>
+        <div class="fila reserva">
+            <div class="ejemplo">
+                <h3>visible</h3>
+                <div class="caja visible">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Suscipit optio consectetur necessitatibus! Voluptate minus voluptatibus ea omnis.</p>
+                </div>
+            </div>
+            <div class="ejemplo">
+                <h3>hidden</h3>
+                <div class="caja hidden">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eaque error neque eligendi mollitia repudiandae provident dolorum impedit nulla rerum quibusdam, voluptates placeat vel dolores magnam iste esse? Quam, aliquam dolore!.</p>
+                </div>
+            </div>
+            <div class="ejemplo">
+                <h3>scroll</h3>
+                <div class="caja scroll">
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Non possimus voluptates asperiores quisquam mollitia praesentium beatae sunt totam animi tempore magni ut, facilis minima vel quae repellat ratione. Nemo, excepturi.</p>
+                </div>
+            </div>
+            <div class="ejemplo">
+                <h3>auto</h3>
+                <div class="caja auto">
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Qui laboriosam ea ipsa id molestiae debitis, praesentium vero dolorem vitae dignissimos eos asperiores, voluptates impedit unde alias ad nam, veniam excepturi?</p>
+                </div>
+            </div>
+          </div>
+        <h2>3. scroll frente a auto, con texto corto</h2>
+        <div class="fila">
+            <div class="ejemplo">
+                <h3>scroll</h3>
+                <div class="caja corto scroll">
+                    <p>Este texto sí cabe.</p>
+                </div>
+            </div>
+            <div class="ejemplo">
+                <h3>auto</h3>
+                <div class="caja corto auto">
+                    <p>Este texto sí cabe.</p>
+                </div>
+            </div>
+        </div>
+
+        <h2>4. Ejes independientes</h2>
+        <div class="caja ejes">
+            <p>Esta primera línea es muy larga y no se rompe, así que se sale por la derecha de la caja.</p>
+            <p>Segunda línea, también larga y sin saltos para forzar el desbordamiento horizontal.</p>
+            <p>Tercera línea.</p>
+            <p>Cuarta línea.</p>
+            <p>Quinta línea: esta ya no cabe en vertical y queda recortada.</p>
+        </div>
+        <h2>5. Texto truncado</h2>
+        <div class="caja truncado">Departamento de Informática: ciclos de FP Básica, Grado Medio y Grado Superior</div>. 
+    </body>
+</html>
